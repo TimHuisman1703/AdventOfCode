@@ -1,5 +1,5 @@
 file = open("aoc03_input.txt")
-g = file.read().split("\n")[:-1]
+g = file.read().split("\n")
 file.close()
 
 g = [[v == "#" for v in row] for row in g]

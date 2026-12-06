@@ -1,5 +1,5 @@
 file = open("aoc01_input.txt")
-l = file.read().strip().split("\n")
+l = file.read().split("\n")
 file.close()
 
 d = {}
