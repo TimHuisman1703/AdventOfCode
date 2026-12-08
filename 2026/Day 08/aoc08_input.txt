@@ -1,0 +1,3 @@
+Seed: spwrnjck
+Password start: 1680
+Password length: 16
